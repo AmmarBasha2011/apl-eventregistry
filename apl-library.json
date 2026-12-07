@@ -2,7 +2,7 @@
   "name": "eventregistry",
   "package": "eventregistry",
   "version": "1.0.0",
-  "title": "مكتبة eventregistry — مكتبة eventregistry للغة APL للغة APL",
+  "title": "مكتبة eventregistry للغة APL",
   "description": "مكتبة eventregistry للغة APL. كلمات عربية للغة APL تلف حزمة eventregistry.",
   "entry": "eventregistry_funcs.py",
   "license": "PSF-2.0",
